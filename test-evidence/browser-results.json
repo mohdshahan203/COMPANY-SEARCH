@@ -1,0 +1,154 @@
+{
+  "about": "Results returned by browser-check.js on the final build, 31 December 2026, copied from the browser. The number is how many checks passed. No check failed in these runs.",
+  "script": "index-CnX9pqZx.js",
+  "scriptSha256": "3D8A44D160B62AC31D3A9C8B83F119BCF952FEBA54674BCD33422EB47941270B",
+  "production": {
+    "data": {
+      "CIN finds exactly its company": 600,
+      "card equals CSV": 600,
+      "details equal CSV": 600,
+      "all 600 companies listed, none twice": "yes, in each of 3 parts"
+    },
+    "names": {
+      "exact name: all companies with it come first": 424,
+      "former name: company shown and explained": 90,
+      "partial word: exact list": 141,
+      "partial two-word name: exact list": 260
+    },
+    "typos": {
+      "misspelling: exact list": 1290,
+      "misspelling: user is told": 1290,
+      "words that no company has together: user is told": 27,
+      "name that is not in the CSV: nothing shown": 10
+    },
+    "numbers": {
+      "CIN with last 6 digits": 120,
+      "CIN with lower case": 120,
+      "CIN with spaces and \"CIN:\"": 120,
+      "CIN with letter O for zero": 120,
+      "CIN with one wrong digit": 120,
+      "sorting": 4
+    },
+    "filters": {
+      "filter combination: exact list": 275,
+      "numbers beside the filters": 275,
+      "empty combination is explained": 55
+    },
+    "layout, screens checked per width": {
+      "320": 11,
+      "375": 11,
+      "430": 11,
+      "768": 11,
+      "1024": 10,
+      "1366": 10,
+      "1920": 10
+    },
+    "buttons": {
+      "example searches": 4,
+      "clear button": 4,
+      "show more": 1,
+      "card opens details": 1,
+      "copy CIN": 1,
+      "look-alike opens": 1,
+      "close returns to the search and focus": 1,
+      "forward opens it again": 1,
+      "back closes it": 1,
+      "typing right after closing is kept": 1,
+      "click on dark background closes": 1,
+      "filter tag removes its filter": 1,
+      "clear filters": 1
+    },
+    "new features, checks passed per width": {
+      "320": 28,
+      "375": 28,
+      "768": 28,
+      "1366": 28
+    },
+    "text contrast in both themes, texts passed per width": {
+      "375": 25850,
+      "1366": 26644
+    }
+  },
+  "development": {
+    "data": {
+      "CIN finds exactly its company": 600,
+      "card equals CSV": 600,
+      "details equal CSV": 600,
+      "all 600 companies listed, none twice": "yes, in each of 3 parts"
+    },
+    "names": {
+      "exact name: all companies with it come first": 424,
+      "former name: company shown and explained": 90,
+      "partial word: exact list": 141,
+      "partial two-word name: exact list": 260
+    },
+    "typos": {
+      "misspelling: exact list": 1290,
+      "misspelling: user is told": 1290,
+      "words that no company has together: user is told": 27,
+      "name that is not in the CSV: nothing shown": 10
+    },
+    "numbers": {
+      "CIN with last 6 digits": 120,
+      "CIN with lower case": 120,
+      "CIN with spaces and \"CIN:\"": 120,
+      "CIN with letter O for zero": 120,
+      "CIN with one wrong digit": 120,
+      "sorting": 4
+    },
+    "filters": {
+      "filter combination: exact list": 275,
+      "numbers beside the filters": 275,
+      "empty combination is explained": 55
+    },
+    "layout, screens checked per width": {
+      "320": 11,
+      "375": 11,
+      "430": 11,
+      "768": 11,
+      "1024": 10,
+      "1366": 10,
+      "1920": 10
+    },
+    "buttons": {
+      "example searches": 4,
+      "clear button": 4,
+      "show more": 1,
+      "card opens details": 1,
+      "copy CIN": 1,
+      "look-alike opens": 1,
+      "close returns to the search and focus": 1,
+      "forward opens it again": 1,
+      "back closes it": 1,
+      "typing right after closing is kept": 1,
+      "click on dark background closes": 1,
+      "filter tag removes its filter": 1,
+      "clear filters": 1
+    },
+    "new features, checks passed per width": {
+      "320": 28,
+      "375": 28,
+      "768": 28,
+      "1366": 28
+    },
+    "text contrast in both themes, texts passed per width": {
+      "375": 25850,
+      "1366": 26644
+    }
+  },
+  "keyTimesMs": {
+    "note": "Measured on the build before the new design (index-CpMGk5NL.js). Not measured again.",
+    "keyPresses": 88,
+    "resultsInPage": {
+      "median": 7.8,
+      "p95": 13.4,
+      "max": 26.9
+    },
+    "resultsPainted": {
+      "median": 14.4,
+      "p95": 26.9,
+      "max": 56.4
+    },
+    "oldMethodStoppedBeforeResultsWereInPage": 20
+  }
+}

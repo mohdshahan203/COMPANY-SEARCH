@@ -1,0 +1,329 @@
+group,typed,meant,expected,returned,wrong,missed,corrected_to,ignored,user_told
+Names not in the CSV,banyan,(not in the CSV),0,33,33,0,banyan>manthan,,yes
+Names not in the CSV,chandra,(not in the CSV),0,20,20,0,chandra>chandika,,yes
+Names not in the CSV,indra,(not in the CSV),0,33,33,0,,,no
+Names not in the CSV,lotus,(not in the CSV),0,27,27,0,,,no
+Names not in the CSV,mango,(not in the CSV),0,26,26,0,mango>rangoliya,,yes
+Names not in the CSV,mountain,(not in the CSV),0,33,33,0,mountain>manthan,,yes
+Names not in the CSV,parvati,(not in the CSV),0,35,35,0,,,no
+Names not in the CSV,varun,(not in the CSV),0,37,37,0,varun>vasundhra,,yes
+Names not in the CSV,vindhya,(not in the CSV),0,211,211,0,vindhya>india,,yes
+"One word alone, every single mistake",indra,infra,51,33,31,49,,,no
+"Real words, but no company has both",aarohan healthcare,(not in the CSV),0,83,83,0,,,no
+"Real words, but no company has both",aarohan textiles,(not in the CSV),0,83,83,0,,,no
+"Real words, but no company has both",aarohan trading,(not in the CSV),0,74,74,0,,,no
+"Real words, but no company has both",chandika chemicals,(not in the CSV),0,90,90,0,,,no
+"Real words, but no company has both",chandika foods,(not in the CSV),0,69,69,0,,,no
+"Real words, but no company has both",devgiri foods,(not in the CSV),0,79,79,0,,,no
+"Real words, but no company has both",devgiri steels,(not in the CSV),0,100,100,0,,,no
+"Real words, but no company has both",falconry foods,(not in the CSV),0,71,71,0,,,no
+"Real words, but no company has both",falconry textiles,(not in the CSV),0,86,86,0,,,no
+"Real words, but no company has both",girnar electricals,(not in the CSV),0,79,79,0,,,no
+"Real words, but no company has both",jaldhara chemicals,(not in the CSV),0,93,93,0,,,no
+"Real words, but no company has both",kaveriya agro,(not in the CSV),0,87,87,0,,,no
+"Real words, but no company has both",kaveriya healthcare,(not in the CSV),0,93,93,0,,,no
+"Real words, but no company has both",lotusfield infra,(not in the CSV),0,77,77,0,,,no
+"Real words, but no company has both",manthan packaging,(not in the CSV),0,86,86,0,,,no
+"Real words, but no company has both",nilgirica chemicals,(not in the CSV),0,86,86,0,,,no
+"Real words, but no company has both",nilgirica software,(not in the CSV),0,62,62,0,,,no
+"Real words, but no company has both",nilgirica trading,(not in the CSV),0,72,72,0,,,no
+"Real words, but no company has both",rangoliya electricals,(not in the CSV),0,81,81,0,,,no
+"Real words, but no company has both",rangoliya software,(not in the CSV),0,71,71,0,,,no
+"Real words, but no company has both",sahyadriya chemicals,(not in the CSV),0,92,92,0,,,no
+"Real words, but no company has both",tarangini trading,(not in the CSV),0,80,80,0,,,no
+"Real words, but no company has both",udayan trading,(not in the CSV),0,87,87,0,,,no
+"Real words, but no company has both",westbrooke agro,(not in the CSV),0,83,83,0,,,no
+"Real words, but no company has both",westbrooke logistics,(not in the CSV),0,65,65,0,,,no
+"Real words, but no company has both",yashodeep trading,(not in the CSV),0,87,87,0,,,no
+"Real words, but no company has both",zephyrus agro,(not in the CSV),0,83,83,0,,,no
+"The earlier 1,290 misspellings",chandika ago,chandika agro,2,20,18,0,chandika ago>chandika,,yes
+"The earlier 1,290 misspellings",jaldhara ago,jaldhara agro,3,24,21,0,jaldhara ago>jaldhara,,yes
+"The earlier 1,290 misspellings",nilgirica ago,nilgirica agro,3,17,14,0,nilgirica ago>nilgirica,,yes
+"The earlier 1,290 misspellings",parvatiya ago,parvatiya agro,3,35,32,0,parvatiya ago>parvatiya,,yes
+"The earlier 1,290 misspellings",rangoliya ago,rangoliya agro,1,26,25,0,rangoliya ago>rangoliya,,yes
+"The earlier 1,290 misspellings",sahyadriya ago,sahyadriya agro,1,24,23,0,sahyadriya ago>sahyadriya,,yes
+"The earlier 1,290 misspellings",vasundhra ago,vasundhra agro,4,37,33,0,vasundhra ago>vasundhra,,yes
+"Two-word name, every single mistake",aarohan indra,aarohan infra,2,52,50,0,,,no
+"Two-word name, every single mistake",bluepeak indra,bluepeak infra,3,58,55,0,,,no
+"Two-word name, every single mistake",chandika ago,chandika agro,2,20,18,0,chandika ago>chandika,,yes
+"Two-word name, every single mistake",chandika aro,chandika agro,2,20,18,0,chandika aro>chandika,,yes
+"Two-word name, every single mistake",chandika indra,chandika infra,1,53,52,0,,,no
+"Two-word name, every single mistake",devgiri indra,devgiri infra,4,65,61,0,,,no
+"Two-word name, every single mistake",everline indra,everline infra,1,60,59,0,,,no
+"Two-word name, every single mistake",falconry indra,falconry infra,1,55,54,0,,,no
+"Two-word name, every single mistake",girnar indra,girnar infra,3,56,53,0,,,no
+"Two-word name, every single mistake",harbourly indra,harbourly infra,1,67,66,0,,,no
+"Two-word name, every single mistake",indrayani indra,indrayani infra,2,33,31,0,,,no
+"Two-word name, every single mistake",jaldhara ago,jaldhara agro,3,24,21,0,jaldhara ago>jaldhara,,yes
+"Two-word name, every single mistake",jaldhara aro,jaldhara agro,3,24,21,0,jaldhara aro>jaldhara,,yes
+"Two-word name, every single mistake",jaldhara indra,jaldhara infra,4,54,50,0,,,no
+"Two-word name, every single mistake",kaveriya indra,kaveriya infra,2,61,59,0,,,no
+"Two-word name, every single mistake",manthan indra,manthan infra,4,66,62,0,,,no
+"Two-word name, every single mistake",nilgirica ago,nilgirica agro,3,17,14,0,nilgirica ago>nilgirica,,yes
+"Two-word name, every single mistake",nilgirica aro,nilgirica agro,3,17,14,0,nilgirica aro>nilgirica,,yes
+"Two-word name, every single mistake",nilgirica indra,nilgirica infra,1,50,49,0,,,no
+"Two-word name, every single mistake",orchidale indra,orchidale infra,3,64,61,0,,,no
+"Two-word name, every single mistake",parvatiya ago,parvatiya agro,3,35,32,0,parvatiya ago>parvatiya,,yes
+"Two-word name, every single mistake",parvatiya aro,parvatiya agro,3,35,32,0,parvatiya aro>parvatiya,,yes
+"Two-word name, every single mistake",parvatiya indra,parvatiya infra,3,68,65,0,,,no
+"Two-word name, every single mistake",quillon indra,quillon infra,2,62,60,0,,,no
+"Two-word name, every single mistake",rangoliya ago,rangoliya agro,1,26,25,0,rangoliya ago>rangoliya,,yes
+"Two-word name, every single mistake",rangoliya aro,rangoliya agro,1,26,25,0,rangoliya aro>rangoliya,,yes
+"Two-word name, every single mistake",rangoliya indra,rangoliya infra,1,58,57,0,,,no
+"Two-word name, every single mistake",sahyadriya ago,sahyadriya agro,1,24,23,0,sahyadriya ago>sahyadriya,,yes
+"Two-word name, every single mistake",sahyadriya aro,sahyadriya agro,1,24,23,0,sahyadriya aro>sahyadriya,,yes
+"Two-word name, every single mistake",sahyadriya indra,sahyadriya infra,3,57,54,0,,,no
+"Two-word name, every single mistake",tarangini indra,tarangini infra,1,58,57,0,,,no
+"Two-word name, every single mistake",udayan indra,udayan infra,1,66,65,0,,,no
+"Two-word name, every single mistake",vasundhra ago,vasundhra agro,4,37,33,0,vasundhra ago>vasundhra,,yes
+"Two-word name, every single mistake",vasundhra aro,vasundhra agro,4,37,33,0,vasundhra aro>vasundhra,,yes
+"Two-word name, every single mistake",vasundhra indra,vasundhra infra,3,69,66,0,,,no
+"Two-word name, every single mistake",westbrooke indra,westbrooke infra,2,58,56,0,,,no
+"Two-word name, every single mistake",yashodeep indra,yashodeep infra,2,65,63,0,,,no
+"Two-word name, every single mistake",zephyrus indra,zephyrus infra,2,57,55,0,,,no
+"Two-word name, one mistake in each word",bluepeakk indra,bluepeak infra,3,58,55,0,bluepeakk>bluepeak,,yes
+"Two-word name, one mistake in each word",bluwpeak indra,bluepeak infra,3,58,55,0,bluwpeak>bluepeak,,yes
+"Two-word name, one mistake in each word",devvgiri indra,devgiri infra,4,65,61,0,devvgiri>devgiri,,yes
+"Two-word name, one mistake in each word",firnar indra,girnar infra,3,56,53,0,firnar>girnar,,yes
+"Two-word name, one mistake in each word",mmanthan indra,manthan infra,4,66,62,0,mmanthan>manthan,,yes
+"Two-word name, one mistake in each word",parvatiy ago,parvatiya agro,3,35,32,0,parvatiy ago>parvatiya,,yes
+"Two-word name, one mistake in each word",quiillon indra,quillon infra,2,62,60,0,quiillon>quillon,,yes
+"Two-word name, one mistake in each word",ufayan indra,udayan infra,1,66,65,0,ufayan>udayan,,yes
+"Two-word name, one mistake in each word",westbrrooke indra,westbrooke infra,2,58,56,0,westbrrooke>westbrooke,,yes
+"Two-word name, one mistake in each word",zephyru fooss,zephyrus foods,1,24,23,0,zephyru fooss>zephyrus,,yes
+"Two-word name, two mistakes in one word",aarohan agep,aarohan agro,3,19,16,0,,agep,yes
+"Two-word name, two mistakes in one word",aarohan aogr,aarohan agro,3,19,16,0,,aogr,yes
+"Two-word name, two mistakes in one word",aarohan flocs,aarohan foods,4,19,15,0,,flocs,yes
+"Two-word name, two mistakes in one word",aarohan ihvra,aarohan infra,2,19,17,0,,ihvra,yes
+"Two-word name, two mistakes in one word",aarohan indrq,aarohan infra,2,52,50,0,indrq>indrayani,,yes
+"Two-word name, two mistakes in one word",aarohan oids,aarohan foods,4,19,15,0,,oids,yes
+"Two-word name, two mistakes in one word",aarohan qgfo,aarohan agro,3,19,16,0,,qgfo,yes
+"Two-word name, two mistakes in one word",aarohan teesl,aarohan steels,2,19,17,0,,teesl,yes
+"Two-word name, two mistakes in one word",aarohan voocs,aarohan foods,4,19,15,0,,voocs,yes
+"Two-word name, two mistakes in one word",arhan steels,aarohan steels,2,68,66,0,,arhan,yes
+"Two-word name, two mistakes in one word",athan trading,manthan trading,3,55,52,0,,athan,yes
+"Two-word name, two mistakes in one word",bluepeak aho,bluepeak agro,1,25,24,0,,aho,yes
+"Two-word name, two mistakes in one word",bluepeak ahr,bluepeak agro,1,25,24,0,,ahr,yes
+"Two-word name, two mistakes in one word",bluepeak aroo,bluepeak agro,1,25,24,0,,aroo,yes
+"Two-word name, two mistakes in one word",bluepeak fios,bluepeak foods,3,25,22,0,,fios,yes
+"Two-word name, two mistakes in one word",bluepeak giods,bluepeak foods,3,25,22,0,,giods,yes
+"Two-word name, two mistakes in one word",bluepeak onra,bluepeak infra,3,25,22,0,,onra,yes
+"Two-word name, two mistakes in one word",bluepeak rgo,bluepeak agro,1,25,24,0,,rgo,yes
+"Two-word name, two mistakes in one word",bluepeak roosd,bluepeak foods,3,25,22,0,,roosd,yes
+"Two-word name, two mistakes in one word",chandika afto,chandika agro,2,20,18,0,,afto,yes
+"Two-word name, two mistakes in one word",chandika agfp,chandika agro,2,20,18,0,,agfp,yes
+"Two-word name, two mistakes in one word",chandika argp,chandika agro,2,20,18,0,,argp,yes
+"Two-word name, two mistakes in one word",chandika kmfra,chandika infra,1,20,19,0,,kmfra,yes
+"Two-word name, two mistakes in one word",chandika sgrl,chandika agro,2,20,18,0,,sgrl,yes
+"Two-word name, two mistakes in one word",chandika unfa,chandika infra,1,20,19,0,,unfa,yes
+"Two-word name, two mistakes in one word",chandika unra,chandika infra,1,20,19,0,,unra,yes
+"Two-word name, two mistakes in one word",dayab steels,udayan steels,3,68,65,0,,dayab,yes
+"Two-word name, two mistakes in one word",devgiri ahto,devgiri agro,3,32,29,0,,ahto,yes
+"Two-word name, two mistakes in one word",devgiri argl,devgiri agro,3,32,29,0,,argl,yes
+"Two-word name, two mistakes in one word",devgiri ibfrq,devgiri infra,4,32,28,0,,ibfrq,yes
+"Two-word name, two mistakes in one word",devgiri irna,devgiri infra,4,32,28,0,,irna,yes
+"Two-word name, two mistakes in one word",devgiri knra,devgiri infra,4,32,28,0,,knra,yes
+"Two-word name, two mistakes in one word",devgiri unfa,devgiri infra,4,32,28,0,,unfa,yes
+"Two-word name, two mistakes in one word",duyan textiles,udayan textiles,4,64,60,0,,duyan,yes
+"Two-word name, two mistakes in one word",egiri electricals,devgiri electricals,2,56,54,0,,egiri,yes
+"Two-word name, two mistakes in one word",everline abroo,everline agro,4,27,23,0,,abroo,yes
+"Two-word name, two mistakes in one word",everline afeo,everline agro,4,27,23,0,,afeo,yes
+"Two-word name, two mistakes in one word",everline ahto,everline agro,4,27,23,0,,ahto,yes
+"Two-word name, two mistakes in one word",everline dlods,everline foods,1,27,26,0,,dlods,yes
+"Two-word name, two mistakes in one word",everline gar,everline agro,4,27,23,0,,gar,yes
+"Two-word name, two mistakes in one word",everline ibfea,everline infra,1,27,26,0,,ibfea,yes
+"Two-word name, two mistakes in one word",everline inrda,everline infra,1,60,59,0,inrda>indrayani,,yes
+"Two-word name, two mistakes in one word",everline mfra,everline infra,1,27,26,0,,mfra,yes
+"Two-word name, two mistakes in one word",everline nifrz,everline infra,1,27,26,0,,nifrz,yes
+"Two-word name, two mistakes in one word",everline ods,everline foods,1,27,26,0,,ods,yes
+"Two-word name, two mistakes in one word",everline oflds,everline foods,1,27,26,0,,oflds,yes
+"Two-word name, two mistakes in one word",everline xtees,everline steels,4,27,23,0,,xtees,yes
+"Two-word name, two mistakes in one word",falconry abo,falconry agro,1,22,21,0,,abo,yes
+"Two-word name, two mistakes in one word",falconry agfoo,falconry agro,1,22,21,0,,agfoo,yes
+"Two-word name, two mistakes in one word",falconry ahri,falconry agro,1,22,21,0,,ahri,yes
+"Two-word name, two mistakes in one word",falconry gr,falconry agro,1,22,21,0,falconry gr>falconry,,yes
+"Two-word name, two mistakes in one word",falconry inea,falconry infra,1,22,21,0,,inea,yes
+"Two-word name, two mistakes in one word",falconry knfa,falconry infra,1,22,21,0,,knfa,yes
+"Two-word name, two mistakes in one word",falconry onfr,falconry infra,1,22,21,0,,onfr,yes
+"Two-word name, two mistakes in one word",falconry seelx,falconry steels,2,22,20,0,,seelx,yes
+"Two-word name, two mistakes in one word",gfnar foods,girnar foods,2,49,47,0,,gfnar,yes
+"Two-word name, two mistakes in one word",gihar agro,girnar agro,1,59,58,0,,gihar,yes
+"Two-word name, two mistakes in one word",gimar logistics,girnar logistics,1,42,41,0,,gimar,yes
+"Two-word name, two mistakes in one word",girnar abor,girnar agro,1,24,23,0,,abor,yes
+"Two-word name, two mistakes in one word",girnar dooes,girnar foods,2,24,22,0,,dooes,yes
+"Two-word name, two mistakes in one word",girnar groo,girnar agro,1,24,23,0,,groo,yes
+"Two-word name, two mistakes in one word",girnar ifr,girnar infra,3,24,21,0,,ifr,yes
+"Two-word name, two mistakes in one word",girnar radng,girnar trading,3,50,47,0,radng>rangoliya,,yes
+"Two-word name, two mistakes in one word",girnar rlods,girnar foods,2,24,22,0,,rlods,yes
+"Two-word name, two mistakes in one word",girnar zbro,girnar agro,1,24,23,0,,zbro,yes
+"Two-word name, two mistakes in one word",gkrnr steels,girnar steels,4,68,64,0,,gkrnr,yes
+"Two-word name, two mistakes in one word",harbourly aargo,harbourly agro,3,53,50,0,aargo>aarohan,,yes
+"Two-word name, two mistakes in one word",harbourly arl,harbourly agro,3,34,31,0,,arl,yes
+"Two-word name, two mistakes in one word",harbourly arto,harbourly agro,3,34,31,0,,arto,yes
+"Two-word name, two mistakes in one word",harbourly fodw,harbourly foods,3,34,31,0,,fodw,yes
+"Two-word name, two mistakes in one word",harbourly ibfea,harbourly infra,1,34,33,0,,ibfea,yes
+"Two-word name, two mistakes in one word",harbourly ifods,harbourly foods,3,34,31,0,,ifods,yes
+"Two-word name, two mistakes in one word",harbourly inga,harbourly infra,1,34,33,0,,inga,yes
+"Two-word name, two mistakes in one word",harbourly ondra,harbourly infra,1,67,66,0,ondra>indrayani,,yes
+"Two-word name, two mistakes in one word",harbourly oos,harbourly foods,3,34,31,0,harbourly oos>harbourly,,yes
+"Two-word name, two mistakes in one word",harbourly pods,harbourly foods,3,34,31,0,,pods,yes
+"Two-word name, two mistakes in one word",ignar software,girnar software,1,45,44,0,,ignar,yes
+"Two-word name, two mistakes in one word",indrayani arp,indrayani agro,3,33,30,0,,arp,yes
+"Two-word name, two mistakes in one word",indrayani ateo,indrayani agro,3,33,30,0,,ateo,yes
+"Two-word name, two mistakes in one word",indrayani fios,indrayani foods,3,33,30,0,,fios,yes
+"Two-word name, two mistakes in one word",indrayani fols,indrayani foods,3,33,30,0,,fols,yes
+"Two-word name, two mistakes in one word",indrayani gari,indrayani agro,3,33,30,0,,gari,yes
+"Two-word name, two mistakes in one word",indrayani ingrz,indrayani infra,2,33,31,0,,ingrz,yes
+"Two-word name, two mistakes in one word",indrayani ira,indrayani infra,2,33,31,0,indrayani ira>indrayani,,yes
+"Two-word name, two mistakes in one word",indrayani ivnra,indrayani infra,2,33,31,0,,ivnra,yes
+"Two-word name, two mistakes in one word",indrayani sfro,indrayani agro,3,33,30,0,,sfro,yes
+"Two-word name, two mistakes in one word",indrayani stdes,indrayani steels,2,33,31,0,,stdes,yes
+"Two-word name, two mistakes in one word",indrayani stdls,indrayani steels,2,33,31,0,,stdls,yes
+"Two-word name, two mistakes in one word",irnat infra,girnar infra,3,51,48,0,,irnat,yes
+"Two-word name, two mistakes in one word",jaldhara aafro,jaldhara agro,3,43,40,0,aafro>aarohan,,yes
+"Two-word name, two mistakes in one word",jaldhara agtl,jaldhara agro,3,24,21,0,,agtl,yes
+"Two-word name, two mistakes in one word",jaldhara agtoo,jaldhara agro,3,24,21,0,,agtoo,yes
+"Two-word name, two mistakes in one word",jaldhara aroo,jaldhara agro,3,24,21,0,jaldhara aroo>jaldhara,,yes
+"Two-word name, two mistakes in one word",jaldhara inrea,jaldhara infra,4,24,20,0,,inrea,yes
+"Two-word name, two mistakes in one word",jaldhara irnra,jaldhara infra,4,24,20,0,,irnra,yes
+"Two-word name, two mistakes in one word",jaldhara knfea,jaldhara infra,4,24,20,0,,knfea,yes
+"Two-word name, two mistakes in one word",jaldhara nfr,jaldhara infra,4,24,20,0,,nfr,yes
+"Two-word name, two mistakes in one word",kaveriya fooca,kaveriya foods,3,28,25,0,,fooca,yes
+"Two-word name, two mistakes in one word",kaveriya fosd,kaveriya foods,3,28,25,0,,fosd,yes
+"Two-word name, two mistakes in one word",kaveriya nifr,kaveriya infra,2,28,26,0,,nifr,yes
+"Two-word name, two mistakes in one word",kaveriya tadng,kaveriya trading,6,28,22,0,,tadng,yes
+"Two-word name, two mistakes in one word",lotusfield abo,lotusfield agro,2,27,25,0,,abo,yes
+"Two-word name, two mistakes in one word",lotusfield agp,lotusfield agro,2,27,25,0,,agp,yes
+"Two-word name, two mistakes in one word",lotusfield arto,lotusfield agro,2,27,25,0,,arto,yes
+"Two-word name, two mistakes in one word",lotusfield faro,lotusfield agro,2,27,25,0,,faro,yes
+"Two-word name, two mistakes in one word",lotusfield fooew,lotusfield foods,1,27,26,0,,fooew,yes
+"Two-word name, two mistakes in one word",lotusfield lfods,lotusfield foods,1,27,26,0,,lfods,yes
+"Two-word name, two mistakes in one word",lotusfield steld,lotusfield steels,3,27,24,0,,steld,yes
+"Two-word name, two mistakes in one word",manthan agi,manthan agro,3,33,30,0,,agi,yes
+"Two-word name, two mistakes in one word",manthan flocs,manthan foods,3,33,30,0,,flocs,yes
+"Two-word name, two mistakes in one word",manthan fooea,manthan foods,3,33,30,0,,fooea,yes
+"Two-word name, two mistakes in one word",manthan imfrs,manthan infra,4,33,29,0,,imfrs,yes
+"Two-word name, two mistakes in one word",manthan knfr,manthan infra,4,33,29,0,,knfr,yes
+"Two-word name, two mistakes in one word",manthan seelw,manthan steels,2,33,31,0,,seelw,yes
+"Two-word name, two mistakes in one word",manthan stews,manthan steels,2,33,31,0,,stews,yes
+"Two-word name, two mistakes in one word",manthan zbro,manthan agro,3,33,30,0,,zbro,yes
+"Two-word name, two mistakes in one word",matha infra,manthan infra,4,7,3,0,matha>manthan/maharashtra,,yes
+"Two-word name, two mistakes in one word",nilgirica abrl,nilgirica agro,3,17,14,0,,abrl,yes
+"Two-word name, two mistakes in one word",nilgirica ahri,nilgirica agro,3,17,14,0,,ahri,yes
+"Two-word name, two mistakes in one word",nilgirica ffoos,nilgirica foods,3,17,14,0,,ffoos,yes
+"Two-word name, two mistakes in one word",nilgirica flds,nilgirica foods,3,17,14,0,,flds,yes
+"Two-word name, two mistakes in one word",nilgirica obfra,nilgirica infra,1,17,16,0,,obfra,yes
+"Two-word name, two mistakes in one word",nilgirica omfra,nilgirica infra,1,17,16,0,,omfra,yes
+"Two-word name, two mistakes in one word",nilgirica oocs,nilgirica foods,3,17,14,0,,oocs,yes
+"Two-word name, two mistakes in one word",nilgirica oodd,nilgirica foods,3,17,14,0,nilgirica oodd>nilgirica,,yes
+"Two-word name, two mistakes in one word",nilgirica qrgo,nilgirica agro,3,17,14,0,,qrgo,yes
+"Two-word name, two mistakes in one word",nilgirica zgrro,nilgirica agro,3,17,14,0,,zgrro,yes
+"Two-word name, two mistakes in one word",orchidale abr,orchidale agro,2,31,29,0,,abr,yes
+"Two-word name, two mistakes in one word",orchidale abrl,orchidale agro,2,31,29,0,,abrl,yes
+"Two-word name, two mistakes in one word",orchidale agti,orchidale agro,2,31,29,0,,agti,yes
+"Two-word name, two mistakes in one word",orchidale atrl,orchidale agro,2,31,29,0,,atrl,yes
+"Two-word name, two mistakes in one word",orchidale folsd,orchidale foods,2,31,29,0,,folsd,yes
+"Two-word name, two mistakes in one word",orchidale ohfra,orchidale infra,3,31,28,0,,ohfra,yes
+"Two-word name, two mistakes in one word",orchidale oids,orchidale foods,2,31,29,0,,oids,yes
+"Two-word name, two mistakes in one word",orchidale srels,orchidale steels,4,31,27,0,,srels,yes
+"Two-word name, two mistakes in one word",parvatiya age,parvatiya agro,3,35,32,0,parvatiya age>parvatiya,,yes
+"Two-word name, two mistakes in one word",parvatiya agf,parvatiya agro,3,35,32,0,parvatiya agf>parvatiya,,yes
+"Two-word name, two mistakes in one word",parvatiya argl,parvatiya agro,3,35,32,0,,argl,yes
+"Two-word name, two mistakes in one word",parvatiya arl,parvatiya agro,3,35,32,0,parvatiya arl>parvatiya,,yes
+"Two-word name, two mistakes in one word",parvatiya fipds,parvatiya foods,4,35,31,0,,fipds,yes
+"Two-word name, two mistakes in one word",parvatiya fofos,parvatiya foods,4,35,31,0,,fofos,yes
+"Two-word name, two mistakes in one word",parvatiya foosw,parvatiya foods,4,35,31,0,,foosw,yes
+"Two-word name, two mistakes in one word",parvatiya fopsd,parvatiya foods,4,35,31,0,,fopsd,yes
+"Two-word name, two mistakes in one word",parvatiya ibgra,parvatiya infra,3,35,32,0,,ibgra,yes
+"Two-word name, two mistakes in one word",parvatiya ifrq,parvatiya infra,3,35,32,0,,ifrq,yes
+"Two-word name, two mistakes in one word",parvatiya ifrs,parvatiya infra,3,35,32,0,,ifrs,yes
+"Two-word name, two mistakes in one word",parvatiya indrz,parvatiya infra,3,68,65,0,indrz>indrayani,,yes
+"Two-word name, two mistakes in one word",parvatiya srels,parvatiya steels,2,35,33,0,,srels,yes
+"Two-word name, two mistakes in one word",quillon agf,quillon agro,5,31,26,0,,agf,yes
+"Two-word name, two mistakes in one word",quillon arto,quillon agro,5,31,26,0,,arto,yes
+"Two-word name, two mistakes in one word",quillon atto,quillon agro,5,31,26,0,,atto,yes
+"Two-word name, two mistakes in one word",quillon fiodx,quillon foods,1,31,30,0,,fiodx,yes
+"Two-word name, two mistakes in one word",quillon fipds,quillon foods,1,31,30,0,,fipds,yes
+"Two-word name, two mistakes in one word",quillon idnra,quillon infra,2,62,60,0,idnra>indrayani,,yes
+"Two-word name, two mistakes in one word",quillon knfrs,quillon infra,2,31,29,0,,knfrs,yes
+"Two-word name, two mistakes in one word",quillon teelx,quillon steels,6,31,25,0,,teelx,yes
+"Two-word name, two mistakes in one word",quillon traig,quillon trading,3,31,28,0,,traig,yes
+"Two-word name, two mistakes in one word",rangoliya abroo,rangoliya agro,1,26,25,0,,abroo,yes
+"Two-word name, two mistakes in one word",rangoliya agel,rangoliya agro,1,26,25,0,,agel,yes
+"Two-word name, two mistakes in one word",rangoliya agfi,rangoliya agro,1,26,25,0,,agfi,yes
+"Two-word name, two mistakes in one word",rangoliya foss,rangoliya foods,1,26,25,0,,foss,yes
+"Two-word name, two mistakes in one word",rangoliya go,rangoliya agro,1,26,25,0,rangoliya go>rangoliya,,yes
+"Two-word name, two mistakes in one word",rangoliya imfrz,rangoliya infra,1,26,25,0,,imfrz,yes
+"Two-word name, two mistakes in one word",rangoliya indea,rangoliya infra,1,26,25,0,,,no
+"Two-word name, two mistakes in one word",rangoliya knrfa,rangoliya infra,1,26,25,0,,knrfa,yes
+"Two-word name, two mistakes in one word",rangoliya nfrz,rangoliya infra,1,26,25,0,,nfrz,yes
+"Two-word name, two mistakes in one word",rangoliya oodx,rangoliya foods,1,26,25,0,,oodx,yes
+"Two-word name, two mistakes in one word",sahyadriya abfo,sahyadriya agro,1,24,23,0,,abfo,yes
+"Two-word name, two mistakes in one word",sahyadriya argp,sahyadriya agro,1,24,23,0,,argp,yes
+"Two-word name, two mistakes in one word",sahyadriya dpods,sahyadriya foods,5,24,19,0,,dpods,yes
+"Two-word name, two mistakes in one word",sahyadriya fodox,sahyadriya foods,5,24,19,0,,fodox,yes
+"Two-word name, two mistakes in one word",sahyadriya fopcs,sahyadriya foods,5,24,19,0,,fopcs,yes
+"Two-word name, two mistakes in one word",sahyadriya gar,sahyadriya agro,1,24,23,0,,gar,yes
+"Two-word name, two mistakes in one word",sahyadriya gari,sahyadriya agro,1,24,23,0,,gari,yes
+"Two-word name, two mistakes in one word",sahyadriya ibfr,sahyadriya infra,3,24,21,0,,ibfr,yes
+"Two-word name, two mistakes in one word",sahyadriya ingar,sahyadriya infra,3,24,21,0,,ingar,yes
+"Two-word name, two mistakes in one word",sahyadriya inrea,sahyadriya infra,3,24,21,0,,inrea,yes
+"Two-word name, two mistakes in one word",sahyadriya oflds,sahyadriya foods,5,24,19,0,,oflds,yes
+"Two-word name, two mistakes in one word",sahyadriya ongra,sahyadriya infra,3,24,21,0,,ongra,yes
+"Two-word name, two mistakes in one word",sayan textiles,udayan textiles,4,64,60,0,,sayan,yes
+"Two-word name, two mistakes in one word",tarangini abroo,tarangini agro,2,25,23,0,,abroo,yes
+"Two-word name, two mistakes in one word",tarangini afto,tarangini agro,2,25,23,0,,afto,yes
+"Two-word name, two mistakes in one word",tarangini atfo,tarangini agro,2,25,23,0,,atfo,yes
+"Two-word name, two mistakes in one word",tarangini fiosd,tarangini foods,2,25,23,0,,fiosd,yes
+"Two-word name, two mistakes in one word",tarangini goosd,tarangini foods,2,25,23,0,,goosd,yes
+"Two-word name, two mistakes in one word",tarangini ibfrz,tarangini infra,1,25,24,0,,ibfrz,yes
+"Two-word name, two mistakes in one word",tarangini imvra,tarangini infra,1,25,24,0,,imvra,yes
+"Two-word name, two mistakes in one word",tarangini onvra,tarangini infra,1,25,24,0,,onvra,yes
+"Two-word name, two mistakes in one word",tarangini vpods,tarangini foods,2,25,23,0,,vpods,yes
+"Two-word name, two mistakes in one word",tarangini zgr,tarangini agro,2,25,23,0,,zgr,yes
+"Two-word name, two mistakes in one word",uayab agro,udayan agro,4,59,55,0,,uayab,yes
+"Two-word name, two mistakes in one word",uaysn software,udayan software,2,45,43,0,,uaysn,yes
+"Two-word name, two mistakes in one word",uayzn logistics,udayan logistics,1,42,41,0,,uayzn,yes
+"Two-word name, two mistakes in one word",udayan aeo,udayan agro,4,34,30,0,,aeo,yes
+"Two-word name, two mistakes in one word",udayan arbo,udayan agro,4,34,30,0,,arbo,yes
+"Two-word name, two mistakes in one word",udayan chemails,udayan chemicals,4,34,30,0,,chemails,yes
+"Two-word name, two mistakes in one word",udayan goodx,udayan foods,1,34,33,0,,goodx,yes
+"Two-word name, two mistakes in one word",udayan ifnrs,udayan infra,1,34,33,0,,ifnrs,yes
+"Two-word name, two mistakes in one word",udayan ofos,udayan foods,1,34,33,0,,ofos,yes
+"Two-word name, two mistakes in one word",udayan rodos,udayan foods,1,34,33,0,,rodos,yes
+"Two-word name, two mistakes in one word",udayan zgfo,udayan agro,4,34,30,0,,zgfo,yes
+"Two-word name, two mistakes in one word",udya textiles,udayan textiles,4,64,60,0,,udya,yes
+"Two-word name, two mistakes in one word",udzyn electricals,udayan electricals,5,56,51,0,,udzyn,yes
+"Two-word name, two mistakes in one word",ueyan foods,udayan foods,1,49,48,0,,ueyan,yes
+"Two-word name, two mistakes in one word",usyan foods,udayan foods,1,49,48,0,,usyan,yes
+"Two-word name, two mistakes in one word",uyaan agro,udayan agro,4,59,55,0,,uyaan,yes
+"Two-word name, two mistakes in one word",uydan electricals,udayan electricals,5,56,51,0,,uydan,yes
+"Two-word name, two mistakes in one word",vasundhra agfi,vasundhra agro,4,37,33,0,,agfi,yes
+"Two-word name, two mistakes in one word",vasundhra fodo,vasundhra foods,1,37,36,0,,fodo,yes
+"Two-word name, two mistakes in one word",vasundhra fplds,vasundhra foods,1,37,36,0,,fplds,yes
+"Two-word name, two mistakes in one word",vasundhra fpodw,vasundhra foods,1,37,36,0,,fpodw,yes
+"Two-word name, two mistakes in one word",vasundhra ggaro,vasundhra agro,4,37,33,0,,ggaro,yes
+"Two-word name, two mistakes in one word",vasundhra goodw,vasundhra foods,1,37,36,0,,goodw,yes
+"Two-word name, two mistakes in one word",vasundhra indrs,vasundhra infra,3,69,66,0,indrs>indrayani,,yes
+"Two-word name, two mistakes in one word",vasundhra inrga,vasundhra infra,3,37,34,0,,inrga,yes
+"Two-word name, two mistakes in one word",vasundhra nfira,vasundhra infra,3,37,34,0,,nfira,yes
+"Two-word name, two mistakes in one word",vasundhra ngra,vasundhra infra,3,37,34,0,,ngra,yes
+"Two-word name, two mistakes in one word",vasundhra sgr,vasundhra agro,4,37,33,0,,sgr,yes
+"Two-word name, two mistakes in one word",vasundhra zgrp,vasundhra agro,4,37,33,0,,zgrp,yes
+"Two-word name, two mistakes in one word",westbrooke fipds,westbrooke foods,2,25,23,0,,fipds,yes
+"Two-word name, two mistakes in one word",westbrooke ignra,westbrooke infra,2,25,23,0,,ignra,yes
+"Two-word name, two mistakes in one word",westbrooke ndra,westbrooke infra,2,25,23,0,,ndra,yes
+"Two-word name, two mistakes in one word",westbrooke teeps,westbrooke steels,5,25,20,0,,teeps,yes
+"Two-word name, two mistakes in one word",westbrooke voofs,westbrooke foods,2,25,23,0,,voofs,yes
+"Two-word name, two mistakes in one word",yashodeep arho,yashodeep agro,7,32,25,0,,arho,yes
+"Two-word name, two mistakes in one word",yashodeep fodx,yashodeep foods,4,32,28,0,,fodx,yes
+"Two-word name, two mistakes in one word",yashodeep fos,yashodeep foods,4,32,28,0,,fos,yes
+"Two-word name, two mistakes in one word",yashodeep ifta,yashodeep infra,2,32,30,0,,ifta,yes
+"Two-word name, two mistakes in one word",yashodeep ofnra,yashodeep infra,2,32,30,0,,ofnra,yes
+"Two-word name, two mistakes in one word",yashodeep omfra,yashodeep infra,2,32,30,0,,omfra,yes
+"Two-word name, two mistakes in one word",yashodeep qro,yashodeep agro,7,32,25,0,,qro,yes
+"Two-word name, two mistakes in one word",yashodeep taro,yashodeep agro,7,32,25,0,,taro,yes
+"Two-word name, two mistakes in one word",zephyrus ibfrz,zephyrus infra,2,24,22,0,,ibfrz,yes
+"Two-word name, two mistakes in one word",zephyrus rooes,zephyrus foods,1,24,23,0,,rooes,yes
+"Two-word name, two mistakes in one word",zephyrus teeks,zephyrus steels,2,24,22,0,,teeks,yes
+"Two-word name, two mistakes in one word",zephyrus unfta,zephyrus infra,2,24,22,0,,unfta,yes
